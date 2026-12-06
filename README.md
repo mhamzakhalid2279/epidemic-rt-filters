@@ -78,3 +78,7 @@ The data were prepared in three steps:
 - Zero-report gaps were redistributed over the gap and its catch-up day.
 - Weekday reporting effects were removed.
 - The dispersion parameter was estimated by maximum likelihood.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The JHU CSSE data in `data/` keeps its own CC BY 4.0 license.
